@@ -1,4 +1,5 @@
 const mongoose = require('mongoose');
+require('./location');
 const dbURI = 'mongodb://localhost/Loc8r';
 
 // Connect to MongoDB
